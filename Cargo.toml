@@ -27,7 +27,7 @@ include      = [
 llmtask     = { version = "0.6", features = ["json", "regex"] }
 # ort moved to the target tables below (mandatory only on the ALLOW-listed
 # targets; opt-in via the `ort` feature on aarch64-macos; absent elsewhere).
-tokenizers  = { version = "0.23", optional = true, default-features = false, features = ["fancy-regex"] }
+tokenizers  = { version = "1.0", optional = true, default-features = false, features = ["fancy-regex"] }
 llguidance  = { version = "1.7", optional = true }
 toktrie     = { version = "1.7", optional = true }
 toktrie_hf_tokenizers = { version = "1.7", optional = true }
